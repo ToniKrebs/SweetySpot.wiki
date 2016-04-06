@@ -22,5 +22,5 @@ Quick Starter Guide
 
 7.	If you think you have stable values and set the machine correct up, just put the live values in the text input field its done, to start the observation of the break-off point click the start observe button
 
-![maintab](SweetySpot / image wiki / main tab.png )
+![maintab](https://github.com/ToniKrebs/SweetySpot/blob/master/image%20wiki/main%20tab.png)
 #
