@@ -1,5 +1,9 @@
 ****Hardware****
 
+**BD FACS Jazz cell sorter**
+
+The Jazz cell sorter don't need a extra hardware installation because there is a built in streaming server, which is streaming the camera video and the server is accessible.
+
 **BD Influx cell sorter**
 
 To use SweetySpot with the BD Influx cell sorter, you need to install a simple capture card on your PC,
@@ -8,10 +12,9 @@ inside of the PC (PC with the Sortware Software) are free PCI and PCIe slots for
 ![Hardware for BD Influx cell sorter](https://github.com/ToniKrebs/Media/blob/master/influx%20sweetyspot%20hardware-2.png)
 
 1.install the capture card on a free PCI or PCIe slot in your PC
+
 2.connect one end of the BNC cable to one input port of the capture card 
+
 3.connect the other end of the BNC cable to the output port of the camera monitor rack, behind of this rack are input and output ports for the camera signal.
 
-![](https://github.com/ToniKrebs/Media/blob/master/monitor%20camera%20front.PNG)
-**BD FACS Jazz cell sorter**
-
-The Jazz cell sorter don't need a extra hardware installation because there is a built in streaming server, which is streaming the camera video and the server is accessible.
+![](https://github.com/ToniKrebs/Media/blob/master/monitor%20camera%20front.PNG)![](https://github.com/ToniKrebs/Media/blob/master/back%20monitor%20rack%20camera.png)
