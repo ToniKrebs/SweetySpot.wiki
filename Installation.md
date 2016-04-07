@@ -11,6 +11,7 @@ inside of the PC (PC with the Sortware Software) are free PCI and PCIe slots for
 2.connect one end of the BNC cable to one input port of the capture card 
 3.connect the other end of the BNC cable to the output port of the camera monitor rack, behind of this rack are input and output ports for the camera signal.
 
+![](https://github.com/ToniKrebs/Media/blob/master/monitor%20camera%20front.PNG)
 **BD FACS Jazz cell sorter**
 
 The Jazz cell sorter don't need a extra hardware installation because there is a built in streaming server, which is streaming the camera video and the server is accessible.
