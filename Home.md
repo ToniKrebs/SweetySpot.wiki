@@ -1,6 +1,6 @@
 Welcome to the SweetySpot Wiki   
 
-[contribut] 
+[contribut] (https://github.com/ToniKrebs/SweetySpot/wiki/Contribute)
 
 [Installation](https://github.com/ToniKrebs/SweetySpot/wiki/Installation)
 
