@@ -6,4 +6,4 @@ Very helpful would it be also if you could  be a beta tester. It would be very n
 
 
 
-[PayPal](https://www.paypal.com/ch/cgi-bin/webscr?cmd=_flow&SESSION=pl5jyJqbIPrT2KBwkLEJ-djCxiqZt65DGIFMkz-XKKAEoM_-hbNIP8Re-Zq&dispatch
+[PayPal](https://www.paypal.com/ch/cgi-bin/webscr?cmd=_flow&SESSION=pl5jyJqbIPrT2KBwkLEJ-djCxiqZt65DGIFMkz-XKKAEoM_-hbNIP8Re-Zq&dispatch)
