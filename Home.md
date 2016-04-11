@@ -1,5 +1,5 @@
 
-1. [projects main overview] (https://github.com/ToniKrebs/SweetySpot.wiki.git) 
+1. [projects main overview] (https://github.com/ToniKrebs/SweetySpot/wiki/main-projects-overview) 
 
 2. [contribut] (https://github.com/ToniKrebs/SweetySpot/wiki/Contribute)
 
