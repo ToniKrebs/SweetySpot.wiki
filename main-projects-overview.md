@@ -1,1 +1,1 @@
-![](https://github.com/ToniKrebs/Media/main project overview-2.png)
+![](https://github.com/ToniKrebs/Media/blob/master/main%20project%20overview-2.png)
