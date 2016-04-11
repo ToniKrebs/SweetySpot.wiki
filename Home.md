@@ -5,6 +5,6 @@
 
 3. [SweetySpot]()
 
-3.1 [Installation](https://github.com/ToniKrebs/SweetySpot/wiki/Installation)
+    3.1 [Installation](https://github.com/ToniKrebs/SweetySpot/wiki/Installation)
 
-3.6 [Quick Starter Guide] (https://github.com/ToniKrebs/SweetySpot/wiki/Quick-Starter-Guide)  
+    3.6 [Quick Starter Guide] (https://github.com/ToniKrebs/SweetySpot/wiki/Quick-Starter-Guide)  
