@@ -3,7 +3,7 @@
 
 2. [contribut] (https://github.com/ToniKrebs/SweetySpot/wiki/Contribute)
 
-3. [SweetySpot]()
+3. [SweetySpot](https://github.com/ToniKrebs/SweetySpot/wiki/SweetySpot)
 
     3.1 [Installation](https://github.com/ToniKrebs/SweetySpot/wiki/Installation)
 
