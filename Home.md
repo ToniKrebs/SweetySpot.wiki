@@ -1,8 +1,10 @@
 
-[projects main overview] (https://github.com/ToniKrebs/SweetySpot.wiki.git) 
+1 [projects main overview] (https://github.com/ToniKrebs/SweetySpot.wiki.git) 
 
-[contribut] (https://github.com/ToniKrebs/SweetySpot/wiki/Contribute)
+2 [contribut] (https://github.com/ToniKrebs/SweetySpot/wiki/Contribute)
 
-[Installation](https://github.com/ToniKrebs/SweetySpot/wiki/Installation)
+3 [SweetySpot]()
 
-[Quick Starter Guide] (https://github.com/ToniKrebs/SweetySpot/wiki/Quick-Starter-Guide) 
+3.1 [Installation](https://github.com/ToniKrebs/SweetySpot/wiki/Installation)
+
+3.6 [Quick Starter Guide] (https://github.com/ToniKrebs/SweetySpot/wiki/Quick-Starter-Guide)  
