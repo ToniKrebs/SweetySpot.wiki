@@ -1,5 +1,6 @@
-Welcome to the SweetySpot Wiki   
-projects main overview 
+
+[projects main overview] (https://github.com/ToniKrebs/SweetySpot.wiki.git) 
+
 [contribut] (https://github.com/ToniKrebs/SweetySpot/wiki/Contribute)
 
 [Installation](https://github.com/ToniKrebs/SweetySpot/wiki/Installation)
