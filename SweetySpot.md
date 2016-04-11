@@ -11,3 +11,13 @@ Since years, BD Influx users are jealously watching the user friendly BD Aria Di
 
 
 ![](https://github.com/ToniKrebs/Media/blob/master/sspot.ico)
+
+
+benefits at a glance
+-	written completely in python for maximum flexibility and fast update release
+-	the key functions like image processing and calculation are in C with python bindings for maximum performance
+-	works out of the box (possible in one folder or one file), meaning no software installation
+-	works on all operating systems (Windows, Mac and Linux), currently for Windows avaiable
+-	completely independent from the company operating software (for example the BD Sortware Software for the BD Influx)
+-	keeps the break off point stable, protects your sample and collection tubes
+-	no need for the operator to sit in front of the machine during long sorts
