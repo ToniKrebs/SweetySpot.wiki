@@ -6,8 +6,4 @@ Very helpful would it be also if you could  be a beta tester. It would be very n
 
 
 
-[PayPal](<img src="Images/Zeile mit logo.png" alt="" width="1505" height="120" class="Kopfzeile" /><form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
-<input type="hidden" name="cmd" value="_s-xclick">
-<input type="hidden" name="hosted_button_id" value="25KAZC6FRFGD2">
-<input type="image" src="https://www.paypalobjects.com/en_US/CH/i/btn/btn_donateCC_LG.gif" border="" name="submit" alt="PayPal - The safer, easier way to pay online!">
-</form>)
+[PayPal](https://www.paypal.com/ch/cgi-bin/webscr?cmd=_flow&SESSION=pl5jyJqbIPrT2KBwkLEJ-djCxiqZt65DGIFMkz-XKKAEoM_-hbNIP8Re-Zq&dispatch
