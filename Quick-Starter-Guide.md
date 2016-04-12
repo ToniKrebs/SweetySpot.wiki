@@ -4,6 +4,8 @@ Welcome to the SweetySpot wiki!
 
 ***
 
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=25KAZC6FRFGD2)
+
 Quick Starter Guide  
 
 1.	double click on the SweetySpot alpha exe file ,the program will execute 
