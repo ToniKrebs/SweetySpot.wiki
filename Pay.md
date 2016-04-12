@@ -1,4 +1,4 @@
-<img src="Images/Zeile mit logo.png" alt="" width="1505" height="120" class="Kopfzeile" />
+<img src="https://www.paypalobjects.com/en_US/CH/i/btn/btn_donateCC_LG.gif" alt="" width="1505" height="120" class="Kopfzeile" />
 <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
 <input type="hidden" name="cmd" value="_s-xclick">
 <input type="hidden" name="hosted_button_id" value="25KAZC6FRFGD2">
