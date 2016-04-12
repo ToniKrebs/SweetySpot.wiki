@@ -8,7 +8,7 @@
 SweetySpot is checking the break of point and you can control with a little hardware upgrade the fluidic system to.
 I like touchscreen's and install one with a raspberry pi, programm a little software "Fluy" to operate the fludic system of the influx with a touchscreen. Summary, I can control the fluidic of the Influx with the touchscrenn, SweetySpot or any other divice because I programm a litle server running on the Raspberry PI.
 
-The Raspberry PI is controlling a kind of microcontroller, a Arduino Uno. My little c programm or so called "sketch" is running continuios on the Arduino. The sketch is doing the same like the controller inside the influx , switching to magnetic valves but know accessible via software without buttons.
+The Raspberry PI is controlling a kind of microcontroller, a Arduino Uno. My little c programm or so called "sketch" is running continuios on the Arduino. The sketch is doing the same like the controller inside the influx , switching to magnetic valves but know accessible and I can programm my own automatic startup,shutdown,debubble or what ever make sence.
 
 **How to bring the Influx closer to state of the art?**
 
