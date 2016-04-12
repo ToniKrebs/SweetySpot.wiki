@@ -22,4 +22,5 @@ benefits at a glance
 -	completely independent from the company operating software (for example the BD Sortware Software for the BD Influx)
 -	keeps the break off point stable, protects your sample and collection tubes
 -	no need for the operator to sit in front of the machine during long sorts
+
 **Don’t forget,” In theory it could be used for every droplet-based cell sorter, not just the BD influx.”**
