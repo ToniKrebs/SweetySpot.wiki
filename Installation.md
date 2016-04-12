@@ -20,3 +20,8 @@ inside of the PC (PC with the Sortware Software) are free PCI and PCIe slots for
 3.connect the other end of the BNC cable to the output port of the camera monitor rack, behind of this rack are input and output ports for the camera signal.
 
 ![](https://github.com/ToniKrebs/Media/blob/master/monitor%20camera%20front.PNG)![](https://github.com/ToniKrebs/Media/blob/master/back%20monitor%20rack%20camera.png)
+
+
+note:
+
+All what you need can you find on Amazon.Unfortunately the 5$ USB-Video crapper aren't working with the OpenCV library for capturing.
