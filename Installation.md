@@ -1,4 +1,4 @@
-****Hardware****
+# ****Hardware****
 
 **BD FACS Jazz cell sorter**
 
@@ -25,3 +25,18 @@ inside of the PC (PC with the Sortware Software) are free PCI and PCIe slots for
 note:
 
 All what you need can you find on Amazon.Unfortunately the 5$ USB-Video crapper aren't working with the OpenCV library for capturing.
+
+
+## ****Software****
+
+-installation is very easy, for the moment the source code is not available but maybe in the future
+
+1. downloading the SweetySpot folder
+
+2. generally that’s it, in this folder you find a SweetySpot alpha.exe file, just double click and the program will execute without any installation
+
+3.to make it more easy you can make a short cut/link this file to the desktop right click on the file SweetySpot alpha.exe and click on short cut and move it to the deskop or connect it to the taskbar etc.
+
+ ***note***: all files, resources and dependencies are in this folder makes SweetySpot independent from what you have installed on your machine so keep the SweetySpot alpha.exe file and all resource in this folder or the program won’t execute proper. You see no installation required and check from time to time this website or follow me for new information and program updates on twitter.
+
+4.have fun 
