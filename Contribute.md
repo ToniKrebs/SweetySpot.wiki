@@ -5,5 +5,4 @@ The services software is free for you and you don't need to spend money for this
 Very helpful would it be also if you could  be a beta tester. It would be very nice if you could contact me to give some feedback or you have also some suggestion to improve the quality and stability of the software. You can contact me via Twitter or write an e-mail (tkflowcytometryprojects@gmail.com). Keep in mind that I’m a single person and I need maybe some days to respond to your e-mail. 
 
 
-
-[PayPal](https://www.paypal.com/ch/cgi-bin/webscr?cmd=_flow&SESSION=pl5jyJqbIPrT2KBwkLEJ-djCxiqZt65DGIFMkz-XKKAEoM_-hbNIP8Re-Zq&dispatch)
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=25KAZC6FRFGD2)
