@@ -13,4 +13,7 @@
 
     3.5 [Tracking - Tab](https://github.com/ToniKrebs/SweetySpot/wiki/Tracking-Tab)
 
-    3.6 [Quick Starter Guide] (https://github.com/ToniKrebs/SweetySpot/wiki/Quick-Starter-Guide)  
+    3.6 [General - Tab](https://github.com/ToniKrebs/SweetySpot/wiki/Tracking-Tab)
+
+
+    3.7 [Quick Starter Guide] (https://github.com/ToniKrebs/SweetySpot/wiki/Quick-Starter-Guide)  
