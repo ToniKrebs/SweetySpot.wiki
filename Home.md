@@ -9,4 +9,6 @@
 
     3.3 [Threshold - Tab](https://github.com/ToniKrebs/SweetySpot/wiki/Tabs)
 
+    3.4 [Stream - Tab](https://github.com/ToniKrebs/SweetySpot/wiki/Tabs)
+
     3.6 [Quick Starter Guide] (https://github.com/ToniKrebs/SweetySpot/wiki/Quick-Starter-Guide)  
