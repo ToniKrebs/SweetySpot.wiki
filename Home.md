@@ -19,4 +19,4 @@
 
     3.7 [Quick Starter Guide] (https://github.com/ToniKrebs/SweetySpot/wiki/Quick-Starter-Guide)  
 
-    3.8 [Sweety Spot Readme] (https://github.com/ToniKrebs/SweetySpot/wiki/Quick-Starter-Guide)  
+    3.8 [Sweety Spot Readme] (https://github.com/ToniKrebs/SweetySpot/wiki/SweetySpot-readme)  
