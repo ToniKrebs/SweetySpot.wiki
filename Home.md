@@ -11,6 +11,6 @@
 
     3.4 [Stream - Tab](https://github.com/ToniKrebs/SweetySpot/wiki/Stream-Tab)
 
-    3.4 [Tracking - Tab](https://github.com/ToniKrebs/SweetySpot/wiki/Stream-Tab)
+    3.4 [Tracking - Tab](https://github.com/ToniKrebs/SweetySpot/wiki/Tracking-Tab)
 
     3.6 [Quick Starter Guide] (https://github.com/ToniKrebs/SweetySpot/wiki/Quick-Starter-Guide)  
