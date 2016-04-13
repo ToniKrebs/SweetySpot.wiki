@@ -7,6 +7,8 @@
 
     3.1 [Installation](https://github.com/ToniKrebs/SweetySpot/wiki/Installation)
 
+    3.2 [Main - Tab](https://github.com/ToniKrebs/SweetySpot/wiki/Installation)
+
     3.3 [Threshold - Tab](https://github.com/ToniKrebs/SweetySpot/wiki/Tabs)
 
     3.4 [Stream - Tab](https://github.com/ToniKrebs/SweetySpot/wiki/Stream-Tab)
