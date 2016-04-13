@@ -1,4 +1,4 @@
-General Settings Tab
+**General Settings Tab**
 
 **1**-You can set the network address for the utopex server to send commands to the Influx. Normally the IP:192.168.111.1 (utopex server computer) and the Port 59121 (where the server is listening) are standard values and should be valid on every influx machines.
 
