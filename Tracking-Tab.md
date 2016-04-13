@@ -19,3 +19,5 @@ The range is the user gap input value +/- the gap value range, if the calculated
 **(4) Amplitude+-:**
 
 To bring the calculated gap value back to the user gap value, the software will change the amplitude value of the machine. You define how big this value will be, normally +/- 0.1 is enough.
+
+![](https://github.com/ToniKrebs/Media/blob/master/Sweetytab%20image/trackingtabphoto.PNG)
