@@ -5,3 +5,4 @@ If you see the threshold image, you can play with this two lines and see what ha
 Currently the automatic stream calculation is not available but will be updated in the future.
 
 
+![](https://github.com/ToniKrebs/Media/blob/master/Sweetytab%20image/streamtab%20photo.PNG)
