@@ -6,4 +6,4 @@ Number 1,2 and 3 – this values are to adjust the threshold image, number 1 sho
 
 If you want more information how the calculation happens, you can visit the OpenCV Website and read the documentation about thresholding with more or less deep information.
 
-http://opencv.org/ ]![](https://github.com/ToniKrebs/Media/blob/master/Sweetytab%20image/thresholdtab%20photo.PNG)
+http://opencv.org/ ![](https://github.com/ToniKrebs/Media/blob/master/Sweetytab%20image/thresholdtab%20photo.PNG)
