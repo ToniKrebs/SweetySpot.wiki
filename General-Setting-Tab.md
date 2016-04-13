@@ -4,3 +4,5 @@ General Settings Tab
 
 
 2-Value of the camera index on your PC for the capture card, if the capture card is the first installed capture device or camera the number is just 0. But if you already installed a camera and then the capture card for the drop camera the value is 1 and so on.
+
+![](https://github.com/ToniKrebs/Media/blob/master/Sweetytab%20image/General%20Settings%20photo.PNG)
