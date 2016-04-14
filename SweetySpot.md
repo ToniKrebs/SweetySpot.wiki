@@ -27,7 +27,7 @@ benefits at a glance
 
 
 
-
+![](https://github.com/ToniKrebs/Media/blob/master/picture%20102.png)
 
 **How it works**
 
