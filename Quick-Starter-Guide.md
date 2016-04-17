@@ -26,3 +26,5 @@ Quick Starter Guide
 
 ![maintab](https://github.com/ToniKrebs/Media/blob/master/main%20tab.png)
 #
+
+g<I would be happy to take your feedback and together with you improve the software. I am also open for any other suggestions or ideas.
