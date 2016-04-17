@@ -24,7 +24,8 @@ Quick Starter Guide
 
 7.	If you think you have stable values and the set-up of the machine is correct, just put the live values in the user text input field. To start the observation of the break-off point, click the start observe button.
 
+**I would be happy to get your feedback to improve the software. I am also open for any other suggestions or ideas.**
+
 ![maintab](https://github.com/ToniKrebs/Media/blob/master/main%20tab.png)
 #
 
-g<I would be happy to take your feedback and together with you improve the software. I am also open for any other suggestions or ideas.
