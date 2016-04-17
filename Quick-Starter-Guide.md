@@ -24,6 +24,8 @@ Quick Starter Guide
 
 7.	If you think you have stable values and the set-up of the machine is correct, just put the live values in the user text input field. To start the observation of the break-off point, click the start observe button.
 
+8. If you have problems running the software, you can contact me: tkflowcytometryprojects@gmail.com
+
 **I would be happy to get your feedback to improve the software. I am also open for any other suggestions or ideas.**
 
 ![maintab](https://github.com/ToniKrebs/Media/blob/master/main%20tab.png)
