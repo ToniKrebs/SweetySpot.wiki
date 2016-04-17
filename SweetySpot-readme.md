@@ -5,7 +5,7 @@
 
 - You don't have access to the source code but you have full acces to the GUI (Graphical User Interface). If you are familiar with Kivy (framework I use for the GUI), you can add your own buttons or make your own GUI. The complete structure of the GUI is in the SweetySpot_alpha.kv file.
 
-**Not working:**
+**Note:**
 
 I realised there is a different behaviour of the program when you run it with the .exe file option. The access to the capture card settings is not working. Also to exit only the camera window isn't possible in the .exe file. If you want to exit, you need to close the whole program.
 
