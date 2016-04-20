@@ -3,7 +3,7 @@
 Welcome to the SweetySpot wiki!
 
 ***
-
+For the BD Jazz you need to mark the checkbox for the Jazz, in the Tab panel go to the General Settings Tab. Now mark the Jazz camera checkbox and unmark the BD Influx camera checkbox before you press the Tracking button.  
 
 
 Quick Starter Guide  
