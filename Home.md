@@ -17,6 +17,8 @@
 
     3.6 [General Settings - Tab](https://github.com/ToniKrebs/SweetySpot/wiki/General-Setting-Tab)
 
-    3.7 [Quick Starter Guide] (https://github.com/ToniKrebs/SweetySpot/wiki/Quick-Starter-Guide)  
+    3.7 [Quick Starter Guide] (https://github.com/ToniKrebs/SweetySpot/wiki/Quick-Starter-Guide)
+
+    3.8 [Troubleshooting]  (https://github.com/ToniKrebs/SweetySpot/wiki/Troubleshooting)
 
     3.8 [Sweety Spot Readme] (https://github.com/ToniKrebs/SweetySpot/wiki/SweetySpot-readme)  
