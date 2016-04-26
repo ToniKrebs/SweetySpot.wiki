@@ -1,8 +1,8 @@
 SweetySpot
 
+SweetySpot observes and automatically readjusts the break-off point by setting new values for the amplitude. In theory it could be used for every droplet-based cell sorter with a camera watching the break-off point and an accessible communication protocol, currently available for the BD Influx and BD Jazz cell sorters. Suat Dervish also developed a breakoff monitoring and regulation software “Breakaway” in 2011.
 
 
-Since years, BD Influx users are jealously watching the user friendly BD Aria Diva Software with Sweet Spot software. Now my new software development for droplet-based cell sorters closes the gap because it can do the same as Sweet Spot but is now available for the BD Influx and BD FACS Jazz. In theory it could be used for every droplet-based cell sorter with a camera watching the break-off point and an accessible communication protocol. My software observes and automatically readjusts the break-off point by setting new values for the amplitude.
 
 
 
