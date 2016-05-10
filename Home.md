@@ -21,4 +21,4 @@
 
     3.8 [Troubleshooting]  (https://github.com/ToniKrebs/SweetySpot/wiki/Troubleshooting)
 
-    3.8 [Sweety Spot Readme] (https://github.com/ToniKrebs/SweetySpot/wiki/SweetySpot-readme)  
+    3.8 [Sweety Spot Readme update beta 20160510] (https://github.com/ToniKrebs/SweetySpot/wiki/SweetySpot-readme)  
