@@ -33,3 +33,7 @@ Quick Starter Guide
 ![maintab](https://github.com/ToniKrebs/Media/blob/master/main%20tab.png)
 #
 
+**since SweetySpot beta version 0.2, the camera image is integrated in the graphical user interface**
+
+![](https://github.com/ToniKrebs/Media/blob/master/Sweetytab%20image/beta%20main%20tab.PNG)
+
