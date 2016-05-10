@@ -14,7 +14,7 @@ Quick Starter Guide
 
 3.	In the main tab click on tracking. 
 
-   Note: 
+   Note: You can scale the camera image in the GUI. Just right mouse click in the lower part of the image, a red dot will appear and then hold the left mouse click. Drag the mouse to the red dot will scale down the image. To disable the scaling of the image, make a left mouse click on the red dot, the red dot will disappearing.  
 
 
 
