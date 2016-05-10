@@ -20,7 +20,7 @@ Quick Starter Guide
 
 5.	The calculation of the gap and stream value takes place between the two lines left and right of the stream. You have to adjust these two lines in the stream tab so that the stream is between this two lines 
 
-6.	In the main tab you can see the calculated gap and stream values. For different nozzles it gives different values. For the 70 nozzle, a gap value around 7-9 is perfect.
+6.	In the main tab you can see the calculated gap and stream values. For different nozzles it gives different values. For the 70 nozzle, a gap value around 7-9 pixel is perfect for my BD Influx but can be different for your machine.
 
 7.	If you think you have stable values and the set-up of the machine is correct, just put the live values in the user text input field. To start the observation of the break-off point, click the start observe button.
 
