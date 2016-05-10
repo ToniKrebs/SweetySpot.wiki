@@ -14,7 +14,9 @@ Quick Starter Guide
 
 3.	In the main tab click on tracking. 
 
-   Note: The library I used for capturing is OpenCV. Sometimes in the beginning it is necessary to click more than once the tracking button. If this is not working go to the threshold tab and lower the c-constant slider value, then it will work. You should see a second window, showing you the captured camera image with the threshold.
+   Note: 
+
+
 
 4.	Next step is to adjust the threshold. Switch to the threshold tab and play with the c-constant value and with the block size slider, until you think you have a clear, nice threshold image 
 
