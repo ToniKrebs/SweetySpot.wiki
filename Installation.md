@@ -33,7 +33,7 @@ All you need you can find on Amazon. Unfortunately the 5$ USB-Video crappers are
 
 -installation is very easy, for the moment the source code is not available but maybe in the future
 
-1. downloading the SweetySpot folder
+1. downloading the SweetySpot folder ([download](https://github.com/ToniKrebs/SweetySpot/archive/master.zip))
 
 2. generally that’s it. In this folder you find a SweetySpot alpha.exe file, just double click and the program will execute without any installation
 
