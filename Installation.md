@@ -15,11 +15,11 @@ inside of the PC (PC with the BD Sortware Software) are free PCI and PCIe slots 
 
 ![Hardware for BD Influx cell sorter](https://github.com/ToniKrebs/Media/blob/master/influx%20sweetyspot%20hardware-2.png)
 
-1.install the capture card on a free PCI or PCIe slot in your PC
+1. install the capture card on a free PCI or PCIe slot in your PC
 
-2.connect one end of the BNC cable to one input port of the capture card 
+2. connect one end of the BNC cable to one input port of the capture card 
 
-3.connect the other end of the BNC cable to the output port of the camera monitor rack, behind this rack are input and output ports for the camera signal.
+3. connect the other end of the BNC cable to the output port of the camera monitor rack, behind this rack are input and output ports for the camera signal.
 
 ![](https://github.com/ToniKrebs/Media/blob/master/monitor%20camera%20front.PNG)![](https://github.com/ToniKrebs/Media/blob/master/back%20monitor%20rack%20camera.png)
 
@@ -41,4 +41,4 @@ All you need you can find on Amazon. Unfortunately the 5$ USB-Video crappers are
 
  ***note***: all files, resources and dependencies are in this folder. This makes SweetySpot independent from what you have installed on your machine so keep the SweetySpot alpha.exe file and all resource in this folder or the program won’t execute properly. You see, no installation is required. Check from time to time this website for new information and program updates.
 
-4.have fun 
+4. have fun 
